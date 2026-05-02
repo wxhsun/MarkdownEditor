@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "g8LnqNbZ/lw=",
+  "success": true,
+  "projectFilePath": "d:\\AmpAgent\\MarkDown\\src\\MarkdownEditor\\MarkdownEditor.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\wuxh.Ampace\\.nuget\\packages\\markdig\\0.33.0\\markdig.0.33.0.nupkg.sha512",
+    "C:\\Users\\wuxh.Ampace\\.nuget\\packages\\microsoft.web.webview2\\1.0.2210.55\\microsoft.web.webview2.1.0.2210.55.nupkg.sha512",
+    "C:\\Users\\wuxh.Ampace\\.nuget\\packages\\scintilla.net\\5.3.2.9\\scintilla.net.5.3.2.9.nupkg.sha512"
+  ],
+  "logs": []
+}
